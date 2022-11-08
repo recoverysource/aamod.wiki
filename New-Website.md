@@ -1,3 +1,5 @@
+## Initial Setup
+
 Follow these steps to build your own regional AA website.
 
  0. [Register](https://domains.google/) a domain with one of the common registrars
