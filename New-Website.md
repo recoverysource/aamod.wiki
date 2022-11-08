@@ -41,8 +41,8 @@ Follow these steps to build your own regional AA website.
 
  9. Wait for a successful build and deploy of your website
 10. Open the `Settings` page of your repository then go to `Pages` and set `Source` to `Branch[gh-pages]`
-11. Wait for DNS to propagate and verify DNS check in `Settings>Pages` passes
-12. Check `Enforce HTTPS`
+11. Wait for DNS to propagate and verify DNS check in `Settings>Pages` passes before checking `Enforce HTTPS`
+12. Introduce the website to your local groups!
 
 ## Google Maps
 
